@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+
+# 証明書・秘密鍵
+*.pem
+*.key
+*.crt
+
+# 環境ごとの設定(*_example をコピーして作る)
+config.py
+config.js
+**/common/const.py
+
+# 撮影した画像など
+*.jpg
+.DS_Store
